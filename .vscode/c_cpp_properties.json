@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "name": "Mac",
+            "includePath": [
+                // General paths of the project
+                "${workspaceFolder}/**",
+                // Standard Homebrew path for public libraries (e.g., cglm)
+                "/usr/local/include",
+                // Critical path for SDL_image, SDL_mixer, and SDL_ttf files
+                "/usr/local/include/SDL2"
+            ],
+            "defines": [],
+            "macFrameworkPath": [
+                "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks"
+            ],
+            "compilerPath": "/usr/bin/clang",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "macos-clang-x64"
+        }
+    ],
+    "version": 4
+}

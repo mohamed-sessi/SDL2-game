@@ -1,0 +1,3 @@
+/Users/benstek/Desktop/MyGame/build/CMakeFiles/my_game.dir
+/Users/benstek/Desktop/MyGame/build/CMakeFiles/edit_cache.dir
+/Users/benstek/Desktop/MyGame/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,60 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Game (SDL Final Working)",
+            "type": "shell",
+            "command": "clang", 
+            "args": [
+                //  (Source Files)
+                
+                "${workspaceFolder}/src/sdl2-demo.c", 
+                "${workspaceFolder}/src/glad.c",  
+                
+                // ----------------------------------------------------
+                // Includes
+                // ----------------------------------------------------
+                // Homebrew's standard path (contains cglm)
+                "-I/usr/local/include", 
+                "-I/usr/local/include/SDL2",
+                // Internal project header files (such as glad.h)
+                "-I${workspaceFolder}/include", 
+                
+                "-I${workspaceFolder}",
+                
+                
+                
+                // Library Path
+                "-L/usr/local/lib",    
+
+                // Library Links
+                "-lSDL2", 
+                "-lSDL2main",
+                "-lSDL2_image", 
+                "-lSDL2_ttf", 
+                "-lSDL2_mixer", 
+                "-lfreetype", 
+                "-lcglm",
+                
+                // Operating System Framework
+                "-framework", "OpenGL",
+                
+                // Output File Name
+                "-o", "${workspaceFolder}/my_game"
+            ],
+            // Specify the current working folder (cwd)
+            "options": {
+                "cwd": "${workspaceFolder}" 
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": "$clang"
+        }
+    ]
+}

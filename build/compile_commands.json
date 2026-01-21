@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/benstek/Desktop/MyGame/build",
+  "command": "/usr/bin/cc  -I/Users/benstek/Desktop/MyGame/include -I/usr/local/opt/glm/include -isystem /usr/local/Cellar/sdl2/2.32.10/include/SDL2 -isystem /usr/local/Cellar/sdl2_image/2.8.8/include/SDL2 -isystem /usr/local/Cellar/sdl2_mixer/2.8.1_1/include/SDL2 -isystem /usr/local/Cellar/sdl2_ttf/2.24.0/include/SDL2 -g -std=gnu17 -fPIE -Wno-deprecated-declarations -o CMakeFiles/my_game.dir/src/sdl2-demo.c.o -c /Users/benstek/Desktop/MyGame/src/sdl2-demo.c",
+  "file": "/Users/benstek/Desktop/MyGame/src/sdl2-demo.c",
+  "output": "CMakeFiles/my_game.dir/src/sdl2-demo.c.o"
+}
+]
